@@ -1,0 +1,23 @@
+[
+    {
+        "title": "Great tool for team collaboration - Microsoft Teams",
+        "description": "Microsoft Teams has revolutionized how our team communicates. The integrations are seamless and the search functionality is excellent. Highly recommend for any organization looking to improve productivity.",
+        "reviewer_name": "John Doe",
+        "rating": "5/5",
+        "date": "2024-01-29"
+    },
+    {
+        "title": "Good but could be better - Microsoft Teams",
+        "description": "We use Microsoft Teams for daily communication. It's reliable but sometimes the interface feels cluttered. Overall a solid choice for most teams.",
+        "reviewer_name": "Jane Smith",
+        "rating": "4/5",
+        "date": "2024-01-01"
+    },
+    {
+        "title": "Excellent customer support - Microsoft Teams",
+        "description": "The customer support team at Microsoft Teams is outstanding. They respond quickly and are very knowledgeable. The product itself meets our needs well.",
+        "reviewer_name": "Mike Johnson",
+        "rating": "5/5",
+        "date": "2024-01-23"
+    }
+]

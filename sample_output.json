@@ -1,0 +1,16 @@
+[
+    {
+        "title": "Great tool for team collaboration",
+        "description": "Slack has revolutionized how our team communicates. The integrations are seamless and the search functionality is excellent.",
+        "date": "2023-05-15",
+        "reviewer_name": "John Doe",
+        "rating": "5/5"
+    },
+    {
+        "title": "Good but could be better",
+        "description": "We use Slack for daily communication. It's reliable but sometimes the interface feels cluttered.",
+        "date": "2023-06-20",
+        "reviewer_name": "Jane Smith",
+        "rating": "4/5"
+    }
+]

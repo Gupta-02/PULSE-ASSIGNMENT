@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+chromedriver_manual.exe
+chromedriver.zip
+LICENSE.chromedriver

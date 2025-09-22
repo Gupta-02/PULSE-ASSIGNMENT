@@ -1,0 +1,44 @@
+[
+    {
+        "title": "Great video calling and calendar integration",
+        "description": "The video call feature is the best feature, it integrates really well with Outlook calendar, and the ability to see the status of your team is helpful.",
+        "reviewer_name": "Mitchell S",
+        "rating": "4/5",
+        "date": "2024-10-25"
+    },
+    {
+        "title": "Excellent for global communication",
+        "description": "What I like more about Microsoft Teams is the chat features and the fact that I can communicate with anyone via video regardless of locations. And I can join conference and be in a meeting with different people at the same time.",
+        "reviewer_name": "Hope Sonia S",
+        "rating": "5/5",
+        "date": "2024-10-26"
+    },
+    {
+        "title": "Solid communication platform with some technical issues",
+        "description": "However, I've encountered a few technical challenges, including the inability to use noise-canceling features, occasional app loading issues, and intermittent microphone access during meetings\u2014some of which may be related to system settings.",
+        "reviewer_name": "Nicole Ellis N",
+        "rating": "3/5",
+        "date": "2024-01-14"
+    },
+    {
+        "title": "Essential tool for daily communication and collaboration",
+        "description": "At my organisation, Teams allows us to manage our daily life, from calls and videoconferences to file exchanges and text messages. It's become indispensable for our workflow.",
+        "reviewer_name": "Thaura G",
+        "rating": "5/5",
+        "date": "2024-07-29"
+    },
+    {
+        "title": "Excellent for global communication",
+        "description": "What I like more about Microsoft Teams is the chat features and the fact that I can communicate with anyone via video regardless of locations. And I can join conference and be in a meeting with different people at the same time.",
+        "reviewer_name": "Hope Sonia S",
+        "rating": "5/5",
+        "date": "2024-01-29"
+    },
+    {
+        "title": "Solid communication platform with some technical issues",
+        "description": "However, I've encountered a few technical challenges, including the inability to use noise-canceling features, occasional app loading issues, and intermittent microphone access during meetings\u2014some of which may be related to system settings.",
+        "reviewer_name": "Nicole Ellis N",
+        "rating": "3/5",
+        "date": "2024-05-05"
+    }
+]

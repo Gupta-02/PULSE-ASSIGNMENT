@@ -1,0 +1,30 @@
+[
+    {
+        "title": "Excellent for global communication",
+        "description": "What I like more about Microsoft Teams is the chat features and the fact that I can communicate with anyone via video regardless of locations. And I can join conference and be in a meeting with different people at the same time.",
+        "reviewer_name": "Hope Sonia S",
+        "rating": "5/5",
+        "date": "2024-11-15"
+    },
+    {
+        "title": "Shared content is hard to find",
+        "description": "For example, when you go into a private chat details and 'shared' tab, you can see 'recent', 'files' and 'links', but you can't find the shared pictures easily, so if you need to find any, you only can do it by scrolling through the chat, which is annoying and slow.",
+        "reviewer_name": "Sergio G",
+        "rating": "3/5",
+        "date": "2024-02-25"
+    },
+    {
+        "title": "Essential tool for daily communication and collaboration",
+        "description": "At my organisation, Teams allows us to manage our daily life, from calls and videoconferences to file exchanges and text messages. It's become indispensable for our workflow.",
+        "reviewer_name": "Thaura G",
+        "rating": "5/5",
+        "date": "2024-03-02"
+    },
+    {
+        "title": "Solid communication platform with some technical issues",
+        "description": "However, I've encountered a few technical challenges, including the inability to use noise-canceling features, occasional app loading issues, and intermittent microphone access during meetings\u2014some of which may be related to system settings.",
+        "reviewer_name": "Nicole Ellis N",
+        "rating": "3/5",
+        "date": "2024-09-19"
+    }
+]
